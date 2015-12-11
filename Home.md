@@ -6,10 +6,13 @@ This app is a way for members of the LDS church to put in their calling and then
 Current Features:
 Currently the site supports registering/logging in and out/inputting a calling and seeing what it is. 
 
+![before submitting calling](https://github.com/oxbot/images/blob/master/pre-submit.PNG)
+
+![after submitting calling](https://github.com/oxbot/images/blob/master/post-submit.PNG)
+
 Database:
 There is only one document, the user. Inside it stores a username, password, and calling
 
 Future Development:
 Eventually will add functionality to the profile page to display current and past callings. Each calling will be able to be clicked on and go to a new page with help/advice that the user gave about that specific calling.
 Users will be able to ask questions and get answers from other users
-
